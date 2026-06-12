@@ -1,0 +1,5 @@
+oauth-output.txt
+oauth-error.txt
+node_modules/
+*.log
+.env
